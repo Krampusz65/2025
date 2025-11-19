@@ -1,0 +1,2 @@
+# 2025
+13.AB 2025-2026 technikusi vizsga
